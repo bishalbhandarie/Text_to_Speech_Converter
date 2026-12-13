@@ -7,6 +7,7 @@ root = Tk()
 root.title("Text to Speech Converter")
 root.geometry("400x200")
 root.maxsize(400,200)
+root.minsize(400,200)
 
 root.iconbitmap("tts.ico")
 def convert():
