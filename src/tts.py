@@ -1,4 +1,3 @@
-from tkinter import *
 from tkinter import messagebox
 from gtts import gTTS
 import random
